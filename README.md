@@ -22,7 +22,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 [CineFlow AI Studio (`v18.8.0`)](https://github.com/husainalmualif/cineflow-ai-studio)
+### 🎬 [CineFlow AI Studio (`v18.8.1`)](https://github.com/husainalmualif/cineflow-ai-studio)
 **منسّق الإنتاج السينمائي والمونتاج الذكي المتكامل**
 
 - **الثالوث السحابي الرائد:** تنسيق `Google Flow` (`Nano Banana 3` + `Omni 1.2` / `Veo 3.1`) و`Flow Music` (`Lyria 4 48kHz Stems`) و`Google AI Studio` (`Gemini 3.8 Flash TTS` & `0.65x` Forensic QA).
