@@ -24,11 +24,11 @@
 <tr>
 <td width="54%" valign="top">
 
-### 🎬 [CineFlow AI Studio (`v21.0.2`)](https://github.com/husainalmualif/cineflow-ai-studio)
+### 🎬 [CineFlow AI Studio (`v21.0.3`)](https://github.com/husainalmualif/cineflow-ai-studio)
 **محرك التوجيه المعياري خماسي الطبقات ومنسّق الإنتاج السينمائي الذكي**
 
 - **الموجّه المعياري (`5-Layer 12-Profile Router`):** `12` مساراً إنتاجياً معزولاً (`profiles/01..12`)، عزل سياق وقت التشغيل للمراجع، `6` محوّلات تنفيذية، بروكسي `720p -g 1` فوري، و`5` بوابات جودة متتابعة (`Gate 0..4`).
-- **الثالوث السحابي + السينما المحلية (`Wan 2.2` & `Blender 5.3`):** تنسيق `Google Flow` (`Nano Banana 3` + `Omni 1.2` / `Veo 3.1`) و`Lyria 4 48kHz` و`Google AI Studio` (`Gemini 3.8 TTS` & `0.65x` QA) بجانب جسر **`ComfyUI Portable + Wan 2.2 I2V A14B GGUF`** (`3-Stage High-Motion` + حارس `F2L` + بوابات `Gate S1/M`) واستوديو **`Blender 5.3 Lab MCP`** (`12` وضعاً `2.5D/3D`).
+- **الثالوث السحابي + السينما المحلية (`Wan 2.2` & `Blender 5.3`):** تنسيق `Google Flow` (`Nano Banana 3` + `Omni 1.2` / `Veo 3.1`) و`Lyria 4 48kHz` و`Google AI Studio` (`Gemini 3.8 TTS` & `0.65x` QA) بجانب جسر **`ComfyUI Portable + Wan 2.2 I2V A14B GGUF`** (`3-Stage High-Motion` + حارس `F2L` + بوابات `Gate S1/M`) واستوديو **`Blender 5.3 Lab MCP`** (`12` وضعاً `2.5D/3D` + `6` مخططات عُقد ومدققات `5.2 LTS / 5.3` الستة).
 - **الدقة الجنائية والتصدير المفتوح:** `18` تطبيق `ArtCraft Rust`، `27` أسلوباً رباعي الأبعاد، `100` انتقال × `4` محاور، التجسيد الصوتي `FFmpeg afir`، بوابة تحكيم **`Gate J >= 7.5/10`**، خادم **`61` أداة MCP** مجمدة، وتصدير مفتوح عبر `scripts/nle_project_exporters.py` (`6-Track timeline.otio` لـ **`DaVinci Resolve Free`** و`CapCut` و`Blender VSE`).
 
 [![Latest Release](https://img.shields.io/github/v/release/husainalmualif/cineflow-ai-studio?style=flat-square&color=E63950)](https://github.com/husainalmualif/cineflow-ai-studio/releases)
@@ -51,7 +51,7 @@
 
 ---
 
-## 🎥 معاينات حية متحركة — Live `CineFlow v21.0.2` Engine Previews
+## 🎥 معاينات حية متحركة — Live `CineFlow v21.0.3` Engine Previews
 
 | 1. محرك السينما والقتال المحلي (`ComfyUI + Wan 2.2 A14B GGUF`) | 2. الموجّه المعياري خماسي الطبقات (`12 Profiles + Gates 0..4`) |
 | :---: | :---: |
