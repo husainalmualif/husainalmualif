@@ -7,6 +7,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9%20%7C%203.11%20%7C%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/husainalmualif/cineflow-ai-studio)
 [![5-Layer Router](https://img.shields.io/badge/5--Layer%20Router-12%20Profiles-0284C7?style=for-the-badge)](https://github.com/husainalmualif/cineflow-ai-studio)
+[![Omni-Cinema VFX](https://img.shields.io/badge/Omni--Cinema-8%20Pillars%20%2B%2012%20VFX-DC2626?style=for-the-badge)](https://github.com/husainalmualif/cineflow-ai-studio/blob/main/references/46-omni-cinema-3d-2d-hyperreal-vfx-scifi-mythic-and-epic-directing.md)
 [![ComfyUI Wan 2.2](https://img.shields.io/badge/ComfyUI-Wan%202.2%20A14B%20GGUF-0EA5E9?style=for-the-badge)](https://github.com/husainalmualif/cineflow-ai-studio)
 [![Blender 5.3](https://img.shields.io/badge/Blender%205.3-2.5D%20%26%20Lab%20MCP-EA7600?style=for-the-badge&logo=blender&logoColor=white)](https://github.com/husainalmualif/cineflow-ai-studio)
 [![ArtCraft](https://img.shields.io/badge/ArtCraft-18%20Rust%20Apps-DEA584?style=for-the-badge&logo=rust&logoColor=black)](https://github.com/husainalmualif/cineflow-ai-studio)
@@ -24,7 +25,7 @@
 <tr>
 <td width="54%" valign="top">
 
-### 🎬 [CineFlow AI Studio (`v21.0.3`)](https://github.com/husainalmualif/cineflow-ai-studio)
+### 🎬 [CineFlow AI Studio (`v21.1.0`)](https://github.com/husainalmualif/cineflow-ai-studio)
 **محرك التوجيه المعياري خماسي الطبقات ومنسّق الإنتاج السينمائي الذكي**
 
 - **الموجّه المعياري (`5-Layer 12-Profile Router`):** `12` مساراً إنتاجياً معزولاً (`profiles/01..12`)، عزل سياق وقت التشغيل للمراجع، `6` محوّلات تنفيذية، بروكسي `720p -g 1` فوري، و`5` بوابات جودة متتابعة (`Gate 0..4`).
@@ -51,7 +52,7 @@
 
 ---
 
-## 🎥 معاينات حية متحركة — Live `CineFlow v21.0.3` Engine Previews
+## 🎥 معاينات حية متحركة — Live `CineFlow v21.1.0` Engine Previews
 
 | 1. محرك السينما والقتال المحلي (`ComfyUI + Wan 2.2 A14B GGUF`) | 2. الموجّه المعياري خماسي الطبقات (`12 Profiles + Gates 0..4`) |
 | :---: | :---: |
